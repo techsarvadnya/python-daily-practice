@@ -1,0 +1,11 @@
+text = "  I love PYTHON programmin  "
+text2 = text.strip()
+print(text2)
+text3 = text.lower()
+print(text3)
+text4 = text.upper()
+print(text4)
+text5 = text.replace("PYTHON", "Python")
+print(text5)
+text6 = text.count("o")
+print(text6)
